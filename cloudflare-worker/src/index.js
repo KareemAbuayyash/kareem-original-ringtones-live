@@ -3,6 +3,7 @@ import { TRACKS } from "./catalog.js";
 const ALLOWED_PRICE_ASSETS = Object.freeze({});
 
 const ALLOWED_ORIGINS = new Set([
+  "https://kareem-ringtone-store-live.pages.dev",
   "https://kareemabuayyash.github.io",
   "http://127.0.0.1:5500",
   "http://localhost:5500",
