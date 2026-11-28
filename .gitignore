@@ -1,0 +1,16 @@
+# Keep original full-resolution artwork and WAV masters local; publish optimized web copies.
+/French Pop/[0-9]*/
+/J-Pop3/[0-9]*/
+/Jazz5/[0-9]*/
+/Latin3/[0-9]*/
+/Turkish/[0-9]*/
+/cloudflare-worker/public/assets/*.mp3
+/cloudflare-worker/public/private-media/
+/cloudflare-worker/.preview-staging/
+/cloudflare-worker/.wrangler/
+/site-media/*/*.mp3
+
+# Original WAV masters and paid downloads stay out of the public repository.
+/cloudflare-worker/public/private-media/
+/cloudflare-worker/public/assets/*.mp3
+/cloudflare-worker/.wrangler/
