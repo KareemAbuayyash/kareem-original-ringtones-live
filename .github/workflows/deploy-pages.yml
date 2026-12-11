@@ -25,7 +25,7 @@ jobs:
       - name: Prepare public storefront files
         run: |
           mkdir -p dist
-          cp index.html store-config.js terms.html privacy.html refund.html dist/
+          cp index.html store-config.js pricing.html terms.html privacy.html refund.html dist/
           cp -R site-media dist/site-media
 
       - name: Deploy to Cloudflare Pages

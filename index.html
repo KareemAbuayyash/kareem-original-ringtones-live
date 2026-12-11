@@ -48,10 +48,10 @@ if (liveCheckoutReady && window.Paddle) {
         if (!transactionId) throw new Error('Could not read the transaction details. Use the recovery link below.');
         let result;
         for (let attempt = 0; attempt < 12; attempt++) {
-          const response = await fetch(`${deliveryWorker}/api/checkout-download-link`, {
+          const response = await fetch(`${deliveryWorker}/api/download-link`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ transactionId })
+            body: JSON.stringify({ transactionId, email: data.data?.customer?.email })
           });
           result = await response.json();
           if (response.status !== 409) break;
